@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "745415698584",
+    "project_id": "askape-cef74",
+    "storage_bucket": "askape-cef74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745415698584:android:14ac05cda27958966b08ed",
+        "android_client_info": {
+          "package_name": "com.askape.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuWol0x40LHqYxqu84cd0taD1uRUMjpEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
